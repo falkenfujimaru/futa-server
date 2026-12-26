@@ -308,6 +308,31 @@ pub static STATIC_FILES: LazyLock<HashMap<&'static str, StaticFile>> = LazyLock:
         ("jdenticon-3.3.0.js", ContentType::JavaScript, &include_bytes!("../static/scripts/jdenticon-3.3.0.js")[..]),
         ("datatables.js", ContentType::JavaScript, &include_bytes!("../static/scripts/datatables.js")[..]),
         ("datatables.css", ContentType::CSS, &include_bytes!("../static/scripts/datatables.css")[..]),
+        (
+            "space-grotesk-latin.woff2",
+            ContentType::new("font", "woff2"),
+            &include_bytes!("../static/scripts/space-grotesk-latin.woff2")[..],
+        ),
+        (
+            "space-grotesk-latin-ext.woff2",
+            ContentType::new("font", "woff2"),
+            &include_bytes!("../static/scripts/space-grotesk-latin-ext.woff2")[..],
+        ),
+        (
+            "jetbrains-mono-latin.woff2",
+            ContentType::new("font", "woff2"),
+            &include_bytes!("../static/scripts/jetbrains-mono-latin.woff2")[..],
+        ),
+        (
+            "jetbrains-mono-latin-ext.woff2",
+            ContentType::new("font", "woff2"),
+            &include_bytes!("../static/scripts/jetbrains-mono-latin-ext.woff2")[..],
+        ),
+        (
+            "noto-sans-jp-japanese.woff2",
+            ContentType::new("font", "woff2"),
+            &include_bytes!("../static/scripts/noto-sans-jp-japanese.woff2")[..],
+        ),
     ]
     .into_iter()
     .map(|(name, content_type, bytes)| {
