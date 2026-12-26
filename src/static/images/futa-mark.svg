@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B0C12"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" stroke="#E60036" stroke-width="2" stroke-opacity="0.55"/>
+  <!-- RX-47 V-Fin Shield Emblem -->
+  <path d="M32 10L50 18V33C50 44.5 42.2 52.8 32 56C21.8 52.8 14 44.5 14 33V18L32 10Z" fill="#141724" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M21 24L32 30L43 24L32 19L21 24Z" fill="#E60036"/>
+  <path d="M32 30V45" stroke="#00E5FF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="30" r="3.2" fill="#FFFFFF"/>
+</svg>

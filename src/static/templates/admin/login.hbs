@@ -1,24 +1,39 @@
-<main class="container-xxl">
-    {{#if error}}
-    <div class="align-items-center p-3 mb-3 text-opacity-50 text-dark bg-warning rounded shadow">
-        <div>
-            <h6 class="mb-0 text-dark">{{error}}</h6>
+<main class="container-xxl futa-auth-shell">
+    <section class="futa-auth-card" aria-labelledby="futa-auth-title">
+        <div class="futa-auth-brand">
+            <img class="futa-auth-mark" src="{{urlpath}}/vw_static/futa-mark.svg" alt="" width="44" height="44">
+            <div>
+                <div class="futa-auth-eyebrow">Futa Vault // Admin</div>
+                <h1 class="futa-auth-title" id="futa-auth-title">Admin access</h1>
+            </div>
         </div>
-    </div>
-    {{/if}}
 
-    <div class="align-items-center p-3 mb-3 text-opacity-75 text-light bg-danger rounded shadow">
-        <div>
-            <h6 class="mb-0 text-light">Authentication key needed to continue</h6>
-            <small>Please provide it below:</small>
+        <p class="futa-auth-subtitle">Enter the admin token to unlock server settings, users, and diagnostics.</p>
 
-            <form class="form-inline" method="post" action="{{urlpath}}/admin">
-                <input type="password" autocomplete="password" class="form-control w-50 mr-2" name="token" placeholder="Enter admin token" autofocus="autofocus">
-                {{#if redirect}}
-                <input type="hidden" id="redirect" name="redirect" value="/{{redirect}}">
-                {{/if}}
-                <button type="submit" class="btn btn-primary mt-2">Enter</button>
-            </form>
+        {{#if error}}
+        <div class="futa-auth-alert" role="alert">{{error}}</div>
+        {{/if}}
+
+        <form class="futa-auth-form" method="post" action="{{urlpath}}/admin">
+            <label class="form-label" for="token">Admin token</label>
+            <input
+                id="token"
+                type="password"
+                autocomplete="current-password"
+                class="form-control futa-auth-input"
+                name="token"
+                placeholder="Paste your admin token"
+                autofocus="autofocus"
+            >
+            {{#if redirect}}
+            <input type="hidden" id="redirect" name="redirect" value="/{{redirect}}">
+            {{/if}}
+            <button type="submit" class="btn btn-primary futa-auth-submit">Unlock admin</button>
+        </form>
+
+        <div class="futa-auth-footnote">
+            <a href="{{urlpath}}/">← Back to Futa Vault</a>
+            <span>Futago Dev // 2FA Vault</span>
         </div>
-    </div>
+    </section>
 </main>

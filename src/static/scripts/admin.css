@@ -908,3 +908,180 @@ nav.navbar {
     border-radius: 9999px;
     background-clip: padding-box;
 }
+
+/* ==========================================================================
+   Futa admin brand + auth screens
+   ========================================================================== */
+
+.navbar-brand.futa-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+img.futa-brand-mark {
+    width: 28px;
+    height: 28px;
+    margin: 0;
+    border-radius: 7px;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.futa-brand-name {
+    font-size: 1.05rem;
+    font-weight: 670;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    color: var(--v2-grey-50);
+}
+
+.futa-brand-divider {
+    width: 1px;
+    height: 16px;
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.futa-brand-tag {
+    font-family: var(--bs-font-monospace);
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: var(--v2-grey-400);
+}
+
+.futa-auth-shell {
+    display: flex;
+    justify-content: center;
+    padding-top: clamp(1.5rem, 7vh, 4rem);
+    padding-bottom: 3rem;
+}
+
+.futa-auth-card {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    overflow: hidden;
+    padding: 1.75rem;
+    background: var(--vw-surface-raised);
+    border: 1px solid var(--vw-border);
+    border-radius: 0.625rem;
+    box-shadow: var(--vw-elevation-overlay);
+}
+
+.futa-auth-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 3px;
+    background: var(--v2-accent);
+}
+
+.futa-auth-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    margin-bottom: 1.25rem;
+}
+
+img.futa-auth-mark {
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    border-radius: 11px;
+    box-shadow: var(--vw-elevation-raised);
+}
+
+.futa-auth-eyebrow {
+    margin-bottom: 0.25rem;
+    font-family: var(--bs-font-monospace);
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--v2-accent);
+}
+
+[data-bs-theme="dark"] .futa-auth-eyebrow {
+    color: var(--v2-red-400);
+}
+
+.futa-auth-title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+}
+
+.futa-auth-subtitle {
+    margin: 0 0 1.25rem;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: var(--vw-text-muted);
+}
+
+.futa-auth-alert {
+    margin-bottom: 1rem;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.8125rem;
+    font-weight: 530;
+    color: var(--v2-red-900);
+    background: var(--v2-red-100);
+    border: 1px solid var(--v2-red-300);
+    border-radius: 0.375rem;
+}
+
+[data-bs-theme="dark"] .futa-auth-alert {
+    color: var(--v2-red-300);
+    background: var(--v2-red-1200);
+    border-color: var(--v2-red-900);
+}
+
+.futa-auth-form .form-label {
+    margin-bottom: 0.375rem;
+    font-size: 0.8125rem;
+    font-weight: 530;
+    color: var(--vw-text);
+}
+
+.futa-auth-input.form-control {
+    width: 100%;
+    min-height: 40px;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.875rem;
+    border-radius: 0.5rem;
+}
+
+.futa-auth-submit.btn {
+    width: 100%;
+    min-height: 40px;
+    margin-top: 0.875rem;
+    font-size: 0.875rem;
+    font-weight: 530;
+    border-radius: 0.5rem;
+}
+
+.futa-auth-footnote {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--vw-border);
+    font-size: 0.75rem;
+    color: var(--vw-text-faint);
+}
+
+.futa-auth-footnote a {
+    font-weight: 530;
+    text-decoration: none;
+}
+
+.futa-auth-footnote a:hover {
+    text-decoration: underline;
+}

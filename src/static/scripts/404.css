@@ -24,3 +24,42 @@ body {
 .vw-404 {
     max-width: 500px; width: 100%;
 }
+/* Futa brand lockup on the standalone 404 page */
+.navbar-brand.futa-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding-top: 0;
+    padding-bottom: 0;
+    font-weight: 670;
+    letter-spacing: -0.02em;
+}
+
+img.futa-brand-mark {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.futa-brand-name {
+    font-size: 1.05rem;
+    line-height: 1;
+    color: #ffffff;
+}
+
+.futa-brand-divider {
+    width: 1px;
+    height: 16px;
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.futa-brand-tag {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: #cbd0de;
+}
